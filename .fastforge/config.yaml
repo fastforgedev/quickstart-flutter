@@ -1,0 +1,8 @@
+project:
+  display_name: Quickstart Flutter
+  app_id: dev.fastforge.quickstart-flutter
+  description: Quickstart Flutter application packaged and published with Fastforge
+  homepage: https://fastforge.dev
+  icon: assets/icon.png
+  license: MIT
+  maintainer: Fastforge <team@fastforge.dev>
